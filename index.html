@@ -1,0 +1,78 @@
+<!--Structure-->
+<!DOCTYPE html>
+<html lang="en">
+    <!--Styles-->
+    <style>
+        .body {
+            background-color: gray;
+        }
+        .h1 {
+            text-align: center;
+            font-weight: bold;
+        }
+        .contact {
+            border: none;
+            width: 100px;
+
+        }
+        .contact:hover {
+            background-color:darkgrey;
+            cursor: pointer;
+            transition: background-color 0.5s ease;
+            transition: background-color 0.5s ease-out;
+        }
+        .learn {
+            border: none;
+            width: 100px;
+            margin-left: 10px;
+        }
+        .learn:hover {
+            background-color:rgba(40, 172, 172, 0.911);
+            cursor: pointer;
+            transition: background-color 0.5s ease;
+            transition: background-color 0.5s ease-out;
+        }
+        .input1 {
+            width: 300px;
+            display: block;
+        }
+    </style>
+    <!-- body of the website  -->
+    <title>About Me</title>
+    <body class="body">
+      <!-- forms -->
+        <form>
+            <label>
+                Enter your username
+            </label>
+            <input type="text" placeholder="example">
+            <label>
+                Enter your password
+            </label>
+            <input type="password" placeholder="Password123">
+            <label>
+                Enter your Email
+            </label>
+            <input type="email" placeholder="example@gmail.com">
+        </form>
+        <!-- content or the main section of the website -->
+        <div><h1 class="h1">Hi, I’m <strong>Ayman</strong>. I’m learning HTML and building my first website. This is where I share my progress and projects.</h1>
+            <input class="input1" type="text" placeholder="Search...">
+        <p>I’m a beginner learning web development. Right now I’m focusing on HTML and CSS, and I want to create clean and simple websites. This site is part of my journey.</p>
+        <button class="contact" onclick="showEmail()">Contact Me</button>
+        <button class="learn" onclick="showparagraph()">Learn More</button>
+        <p hidden id="paragraph">I'm currently learning the basics of web development, starting with HTML and slowly moving into CSS and more advanced features. I enjoy building simple pages and improving them step by step. My goal is to create clean, well-structured websites and continue getting better with every project I make.</p>
+        <p hidden id="email"> Contact: Aforaclubcommunity@gmail.com</p>
+        </div>
+        <!-- events listeners -->
+        <script>
+            function showparagraph() {
+                document.getElementById("paragraph").removeAttribute("hidden");
+            }
+            function showEmail() {
+                document.getElementById("email").removeAttribute("hidden");
+            }
+        </script>
+        <!--End-->
+    </body>
+</html>
